@@ -1,214 +1,231 @@
 
-/* ==========================================
-   JANE MBUGUA - ACADEMIC PORTFOLIO
-   Interactive Learning Journey
-========================================== */
+/* =====================================================
+   JANE MBUGUA | CTIC PROFESSIONAL PORTFOLIO
+   Website interactions and course unit content
+===================================================== */
 
-const weeklyJourney = [
-
+const courseUnits = [
     {
-        week: "WEEK 01",
-        title: "Introduction to Learner-Centred Education",
-        summary: "Understanding the shift from teacher-centred to learner-centred education.",
+        number: "01",
+        title: "British National Curriculum (BNC)",
+        description: "Understanding the structure, principles and classroom application of the British National Curriculum.",
+
         topics: [
-            "Overview of learner-centred pedagogy",
-            "Teacher roles versus learner roles",
-            "Shifting from content-driven to learner-driven instruction",
-            "Global and local trends"
+            "Curriculum structure and organisation",
+            "Curriculum planning and learning objectives",
+            "Assessment approaches",
+            "Teaching and learning strategies",
+            "21st-century skills",
+            "Differentiation and curriculum adaptation"
         ],
-        reflection: "This week introduced the principles of learner-centred education. I explored the changing roles of teachers and learners and understood why teaching should focus on the needs, interests and active participation of learners. The discussions helped me appreciate the importance of giving learners greater responsibility in the learning process."
+
+        outcomes: [
+            "Understand curriculum expectations",
+            "Connect learning objectives with classroom planning",
+            "Consider assessment and learner needs"
+        ],
+
+        application: "Use curriculum objectives to guide lesson planning, classroom activities and checks for understanding."
     },
 
     {
-        week: "WEEK 02",
-        title: "Foundations of Learning Theories I",
-        summary: "Exploring behaviourism, cognitivism and constructivism.",
+        number: "02",
+        title: "ICT Applications in Education",
+        description: "Exploring how digital tools and resources can support teaching, learning and learner engagement.",
+
         topics: [
-            "Behaviourism and classroom applications",
-            "Cognitivism and information processing",
-            "Piaget's constructivism",
-            "Vygotsky's social constructivism"
+            "ICT integration in teaching and learning",
+            "Digital learning resources",
+            "Educational technology tools",
+            "Interactive learning experiences",
+            "Digital literacy",
+            "Responsible use of technology"
         ],
-        reflection: "This week focused on three major learning theories. Behaviourism helped me understand how reinforcement and feedback influence behaviour. Cognitivism highlighted how learners process and retain information. Constructivism demonstrated the importance of learners actively building knowledge through experience and interaction. I recognised that understanding these theories helps teachers make informed instructional decisions."
+
+        outcomes: [
+            "Identify appropriate educational technologies",
+            "Connect digital tools to learning purposes",
+            "Consider accessibility and responsible use"
+        ],
+
+        application: "Select a digital resource that supports a clear learning objective and offers meaningful learner participation."
     },
 
     {
-        week: "WEEK 03",
-        title: "Foundations of Learning Theories II",
-        summary: "Understanding social, experiential, humanistic and digital learning.",
-        topics: [
-            "Social learning theory",
-            "Kolb's experiential learning",
-            "Humanistic learning theory",
-            "Connectivism and digital learning"
-        ],
-        reflection: "This week expanded my understanding of learning through social interaction, experience and personal development. I explored how observation, collaboration and practical experiences influence learning. Connectivism also highlighted how technology and digital networks have changed the way knowledge is accessed and shared."
-    },
+        number: "03",
+        title: "International Baccalaureate (IB)",
+        description: "Exploring the IB educational philosophy and its emphasis on inquiry and international-mindedness.",
 
-    {
-        week: "WEEK 04",
-        title: "Learning Styles and Multiple Intelligences",
-        summary: "Recognising individual strengths and different ways of engaging with learning.",
         topics: [
-            "Learning styles debates",
-            "Gardner's Multiple Intelligences theory",
-            "Identifying learner strengths",
-            "Designing instruction for diverse abilities"
-        ],
-        reflection: "This week focused on learning styles and Gardner's Multiple Intelligences theory. I explored how learners demonstrate different strengths and abilities. The discussions reinforced the importance of varying classroom activities and giving learners different opportunities to demonstrate their understanding. I also appreciated the need to avoid limiting learners through fixed labels."
-    },
-
-    {
-        week: "WEEK 05",
-        title: "Inclusive Education and Learner Diversity",
-        summary: "Creating learning environments where every learner can participate.",
-        topics: [
-            "Principles of inclusive education",
-            "Universal Design for Learning",
-            "Differentiated instruction",
-            "Culturally responsive pedagogy"
-        ],
-        reflection: "This week helped me understand the importance of inclusive education and recognising learner diversity. I explored Universal Design for Learning, differentiated instruction and culturally responsive pedagogy. I learnt that inclusion requires teachers to identify and reduce barriers to learning while providing equal opportunities for participation and achievement."
-    },
-
-    {
-        week: "WEEK 06",
-        title: "Learning Difficulties and Special Educational Needs",
-        summary: "Understanding learning difficulties and supporting learners with diverse needs.",
-        topics: [
-            "Dyslexia",
-            "Dyscalculia",
-            "Attention Deficit Hyperactivity Disorder (ADHD)",
-            "Instructional adaptations and accommodations",
-            "Collaboration with parents and support services"
-        ],
-        reflection: "This week explored common learning difficulties such as dyslexia, dyscalculia and ADHD. I learnt about the barriers that learners may experience and the importance of appropriate instructional adaptations. Group presentations on different learning difficulties helped me appreciate the need for patience, understanding and collaboration when supporting learners with additional needs."
-    },
-
-    {
-        week: "WEEK 07",
-        title: "Learner-Centred Pedagogical Strategies",
-        summary: "Exploring active, collaborative and inquiry-based learning.",
-        topics: [
-            "Active learning strategies",
+            "IB educational philosophy and frameworks",
             "Inquiry-based learning",
-            "Problem-based learning",
-            "Project-based learning",
-            "Collaborative and cooperative learning"
+            "International-mindedness",
+            "Learner agency",
+            "Approaches to Teaching and Learning",
+            "Global perspectives"
         ],
-        reflection: "This week focused on practical teaching strategies that encourage learner participation. I explored active learning, inquiry-based learning, problem-based learning and project-based learning. I understood that learners develop deeper understanding when they investigate questions, solve problems, share ideas and work collaboratively."
+
+        outcomes: [
+            "Understand key elements of IB education",
+            "Recognise the role of inquiry and learner agency",
+            "Connect learning with international-mindedness"
+        ],
+
+        application: "Use open-ended questions and opportunities for learners to explore ideas, make connections and consider different perspectives."
     },
 
     {
-        week: "WEEK 08",
-        title: "Technology-Enhanced Learner-Centred Learning",
-        summary: "Using digital tools and assistive technologies to improve learning.",
+        number: "04",
+        title: "International General Certificate of Secondary Education (IGCSE)",
+        description: "Understanding the Cambridge international secondary curriculum and its implications for teaching and assessment.",
+
         topics: [
-            "Digital tools for learner engagement",
-            "Blended and online learning",
-            "Assistive technologies",
-            "Ethical and responsible use of technology"
+            "Cambridge international education framework",
+            "Curriculum structure and subject outcomes",
+            "Assessment and examinations",
+            "Teaching methodologies",
+            "Independent learning",
+            "Subject-focused planning"
         ],
-        reflection: "This week examined the role of technology in supporting learner-centred education. I explored digital tools, blended learning and assistive technologies. I learnt that technology can improve engagement and accessibility when used purposefully. Responsible and ethical use of digital tools is equally important."
+
+        outcomes: [
+            "Relate subject outcomes to lesson planning",
+            "Understand the role of assessment",
+            "Support independent learning"
+        ],
+
+        application: "Align lesson activities with subject learning objectives and use assessment to check learners' understanding."
     },
 
     {
-        week: "WEEK 09",
-        title: "Learner-Centred Assessment I",
-        summary: "Understanding assessment for learning and the importance of feedback.",
+        number: "05",
+        title: "Internationalism and International Education",
+        description: "Considering global citizenship, cultural diversity and learning in an interconnected world.",
+
         topics: [
-            "Principles of formative assessment",
-            "Feedback for learning",
-            "Self-assessment",
-            "Peer assessment",
-            "Rubrics and success criteria"
+            "International education perspectives",
+            "Global citizenship",
+            "Cultural diversity and inclusion",
+            "Intercultural understanding",
+            "Global competencies",
+            "International-mindedness"
         ],
-        reflection: "This week focused on formative assessment and how assessment can support learning rather than simply measure achievement. I explored feedback, self-assessment, peer assessment, rubrics and success criteria. I recognised that timely and constructive feedback helps learners identify their progress and areas that need improvement."
+
+        outcomes: [
+            "Recognise the value of multiple perspectives",
+            "Promote respectful intercultural understanding",
+            "Connect local and global contexts"
+        ],
+
+        application: "Include varied cultural perspectives in classroom examples and encourage respectful discussion."
     },
 
     {
-        week: "WEEK 10",
-        title: "Authentic and Inclusive Assessment",
-        summary: "Using practical assessment approaches to recognise learner competencies.",
-        topics: [
-            "Authentic assessment",
-            "Performance-based assessment",
-            "Competency-based assessment",
-            "Assessment adaptations",
-            "Using assessment data to inform instruction"
-        ],
-        reflection: "This week explored authentic, performance-based and competency-based assessment. I examined how assessment can be adapted to accommodate learners with different needs and abilities. I learnt the importance of using assessment information to identify learning gaps, adjust teaching approaches and improve learner outcomes."
-    },
+        number: "06",
+        title: "Learner-Centred Pedagogy and Practicum",
+        description: "Exploring learning theories, inclusive teaching, assessment and reflective classroom practice.",
 
-    {
-        week: "WEEK 11",
-        title: "Practicum: Planning and Implementation",
-        summary: "Applying learner-centred principles in lesson planning and teaching.",
         topics: [
-            "Learner-centred lesson planning",
-            "Micro-teaching",
-            "Peer feedback",
-            "Classroom-based or simulated practicum",
-            "Observation and mentoring"
+            "Behaviourism, Cognitivism and Constructivism",
+            "Social, Experiential, Humanistic and Connectivist learning",
+            "Multiple Intelligences",
+            "Inclusive Education and Special Educational Needs",
+            "Learner-centred teaching strategies",
+            "Technology-enhanced learning",
+            "Formative and summative assessment",
+            "Self-assessment and peer assessment",
+            "Project-based assessment",
+            "Portfolio and performance-based assessment",
+            "Teaching practice and reflection"
         ],
-        reflection: "This week connected educational theory with teaching practice. I explored lesson planning using learner-centred approaches, micro-teaching, classroom implementation and peer feedback. I appreciated the importance of planning lessons that encourage participation, accommodate learner differences and provide opportunities for meaningful assessment."
-    },
 
-    {
-        week: "WEEK 12",
-        title: "Practicum Reflection and Course Integration",
-        summary: "Reflecting on professional growth and connecting theory with practice.",
-        topics: [
-            "Reflective practice",
-            "Professional growth",
-            "Evaluating the impact of teaching",
-            "Integrating theory and practice",
-            "Portfolio presentation"
+        outcomes: [
+            "Relate learning theories to teaching practice",
+            "Plan inclusive learning experiences",
+            "Consider assessment approaches that support learning",
+            "Reflect on teaching and learner progress"
         ],
-        reflection: "The final week brought together the key concepts explored throughout the course. I reflected on the importance of learner-centred teaching, professional development and evidence-based practice. I recognised that becoming an effective teacher requires continuous reflection, adaptation and a commitment to improving learning experiences for all learners."
+
+        application: "Plan learning that encourages active participation, provides appropriate support and uses assessment evidence to guide next steps."
     }
-
 ];
 
 
-/* ==========================================
-   DISPLAY WEEKLY LEARNING CARDS
-========================================== */
+/* =====================================================
+   GENERATE CTIC COURSE UNIT CARDS
+===================================================== */
 
-const weeksContainer = document.getElementById("weeksContainer");
+const unitsContainer = document.getElementById("course-units");
 
-if (weeksContainer) {
+if (unitsContainer) {
 
-    weeksContainer.innerHTML = weeklyJourney.map((item, index) => `
+    unitsContainer.innerHTML = courseUnits.map((unit, index) => `
 
-        <article class="week-card">
+        <article class="week-card unit-card">
 
-            <span class="week-number">${item.week}</span>
+            <span class="week-number">
+                UNIT ${unit.number}
+            </span>
 
-            <h3>${item.title}</h3>
+            <h3>${unit.title}</h3>
 
-            <p>${item.summary}</p>
+            <p>${unit.description}</p>
+
+            <div class="unit-preview">
+
+                <strong>Key areas</strong>
+
+                <p>
+                    ${unit.topics.slice(0, 3).join(" · ")}
+                </p>
+
+            </div>
 
             <button
-                class="reflection-toggle"
+                class="reflection-toggle unit-toggle"
+                type="button"
                 data-index="${index}"
                 aria-expanded="false"
-                aria-controls="week-${index}"
-            >
-                Explore This Week +
+                aria-controls="unit-details-${index}">
+
+                Explore Unit
+                <span aria-hidden="true">+</span>
+
             </button>
 
-            <div class="week-details" id="week-${index}">
+            <div
+                class="week-details unit-details"
+                id="unit-details-${index}"
+                hidden>
 
-                <h4>Key Learning Areas</h4>
+                <h4>Key Areas Covered</h4>
 
                 <ul>
-                    ${item.topics.map(topic => `<li>${topic}</li>`).join("")}
+                    ${unit.topics.map(topic => `
+                        <li>${topic}</li>
+                    `).join("")}
                 </ul>
 
-                <h4>Learning Reflection</h4>
+                <h4>Learning Outcomes</h4>
 
-                <p>${item.reflection}</p>
+                <ul>
+                    ${unit.outcomes.map(outcome => `
+                        <li>${outcome}</li>
+                    `).join("")}
+                </ul>
+
+                <h4>Classroom Application</h4>
+
+                <p>${unit.application}</p>
+
+                <h4>Related Assignments</h4>
+
+                <p>
+                    Explore the available group assignments and
+                    academic presentations in the
+                    <a href="#evidence">Evidence of Learning</a>
+                    section.
+                </p>
 
             </div>
 
@@ -219,36 +236,44 @@ if (weeksContainer) {
 }
 
 
-/* ==========================================
-   EXPAND WEEKLY REFLECTIONS
-========================================== */
+/* =====================================================
+   EXPAND AND COLLAPSE COURSE UNIT DETAILS
+===================================================== */
 
 document.addEventListener("click", function(event) {
 
-    const button = event.target.closest(".reflection-toggle");
+    const button = event.target.closest(".unit-toggle");
 
     if (!button) return;
 
-    const index = button.dataset.index;
-    const details = document.getElementById(`week-${index}`);
+    const details = document.getElementById(
+        button.getAttribute("aria-controls")
+    );
 
-    const isOpen = details.classList.toggle("active");
+    if (!details) return;
 
-    button.textContent = isOpen
-        ? "Close Reflection −"
-        : "Explore This Week +";
+    const isOpen = button.getAttribute("aria-expanded") === "true";
 
-    button.setAttribute("aria-expanded", isOpen);
+    button.setAttribute("aria-expanded", String(!isOpen));
+
+    details.hidden = isOpen;
+
+    details.classList.toggle("active", !isOpen);
+
+    button.innerHTML = isOpen
+        ? 'Explore Unit <span aria-hidden="true">+</span>'
+        : 'Close Unit <span aria-hidden="true">−</span>';
 
 });
 
 
-/* ==========================================
+/* =====================================================
    MOBILE NAVIGATION
-========================================== */
+===================================================== */
 
 const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.querySelector(".nav-links");
+
+const navLinks = document.getElementById("primaryNav");
 
 if (menuToggle && navLinks) {
 
@@ -256,11 +281,17 @@ if (menuToggle && navLinks) {
 
         const isOpen = navLinks.classList.toggle("active");
 
-        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
 
-        menuToggle.textContent = isOpen ? "✕" : "☰";
+        menuToggle.textContent = isOpen ? "×" : "☰";
 
     });
+
+
+    // Close mobile menu after selecting a navigation link
 
     navLinks.querySelectorAll("a").forEach(link => {
 
@@ -268,9 +299,9 @@ if (menuToggle && navLinks) {
 
             navLinks.classList.remove("active");
 
-            menuToggle.textContent = "☰";
-
             menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.textContent = "☰";
 
         });
 
@@ -279,31 +310,43 @@ if (menuToggle && navLinks) {
 }
 
 
-/* ==========================================
+/* =====================================================
    AUTOMATIC FOOTER YEAR
-========================================== */
+===================================================== */
 
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
+
     yearElement.textContent = new Date().getFullYear();
+
 }
 
 
-/* ==========================================
-   NAVIGATION SCROLL EFFECT
-========================================== */
+/* =====================================================
+   NAVBAR SCROLL EFFECT
+===================================================== */
 
-window.addEventListener("scroll", function() {
+const navbar = document.getElementById("navbar");
 
-    const navbar = document.getElementById("navbar");
+function updateNavbar() {
 
-    if (navbar) {
+    if (!navbar) return;
 
-        navbar.classList.toggle("scrolled", window.scrollY > 50);
+    navbar.classList.toggle(
+        "scrolled",
+        window.scrollY > 30
+    );
 
-    }
+}
 
+window.addEventListener("scroll", updateNavbar, {
+    passive: true
 });
 
-console.log("Jane Mbugua's Academic Portfolio Loaded Successfully.");
+updateNavbar();
+
+
+/* =====================================================
+   END OF PORTFOLIO SCRIPT
+===================================================== */
